@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研 REA · 论文逆向工程"
+  short_description: "从论文成品反推研究决策，带你从最初线索重新走到解法，学会判断下一步"
+  default_prompt: "用 $paper-rea 逆向还原这篇论文。把答案先遮住，带我从问题的起点走到解法，说明每次选择的依据和仍然未知的部分。"
